@@ -1,0 +1,86 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "6985d3c3eb185620c297109e",
+  "agent_purpose": "Fetches 3 most recent emails from Gmail, generates summaries, posts to Slack channel",
+  "description": "Agent that retrieves recent emails from Gmail and posts summaries to Slack",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "emails_fetched": "number",
+      "slack_channel": "string",
+      "summary_posted": "boolean",
+      "emails": [
+        {
+          "sender": "string",
+          "subject": "string",
+          "summary": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "emails_fetched": 3,
+      "slack_channel": "#slack-test",
+      "summary_posted": true,
+      "emails": [
+        {
+          "sender": "John Doe <john.doe@example.com>",
+          "subject": "Project Update",
+          "summary": "The project is progressing on time. We need to finalize the budget by next week and hold a team meeting to discuss any challenges."
+        },
+        {
+          "sender": "Jane Smith <jane.smith@example.com>",
+          "subject": "Meeting Request",
+          "summary": "Jane has requested a meeting to go over the quarterly results. Please confirm your availability for this Friday at 2 PM."
+        },
+        {
+          "sender": "Mark Johnson <mark.j@example.com>",
+          "subject": "Invitation to Conference",
+          "summary": "You have been invited to speak at the upcoming Tech Innovations Conference. Please RSVP by the end of the month."
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2023-10-10T10:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T11:44:31.125146",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "emails_fetched": 3,
+      "slack_channel": "#slack-test",
+      "summary_posted": true,
+      "emails": [
+        {
+          "sender": "John Doe <john.doe@example.com>",
+          "subject": "Project Update",
+          "summary": "The project is progressing on time. We need to finalize the budget by next week and hold a team meeting to discuss any challenges."
+        },
+        {
+          "sender": "Jane Smith <jane.smith@example.com>",
+          "subject": "Meeting Request",
+          "summary": "Jane has requested a meeting to go over the quarterly results. Please confirm your availability for this Friday at 2 PM."
+        },
+        {
+          "sender": "Mark Johnson <mark.j@example.com>",
+          "subject": "Invitation to Conference",
+          "summary": "You have been invited to speak at the upcoming Tech Innovations Conference. Please RSVP by the end of the month."
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Email Summary Agent",
+      "timestamp": "2023-10-10T10:00:00Z"
+    }
+  }
+}

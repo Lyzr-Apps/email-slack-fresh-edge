@@ -1,0 +1,15 @@
+{
+  "agent_name": "Email Summary Agent",
+  "agent_id": "6985d3c3eb185620c297109e",
+  "test_message": "Fetch my latest 3 emails and post a summary to #slack-test",
+  "expected_purpose": "Fetches 3 most recent emails from Gmail, generates summaries, posts to Slack channel",
+  "timestamp": "2026-02-06T11:44:09.717020",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "```json\n{\n  \"status\": \"error\",\n  \"result\": {\n    \"emails_fetched\": 0,\n    \"slack_channel\": \"#slack-test\",\n    \"summary_posted\": false,\n    \"emails\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Summary Agent\",\n    \"timestamp\": \"2023-11-03T12:00:00Z\"\n  }\n}\n```\n\nIt appears there's an error with fetching emails due to an issue with the connected Gmail account. Please ensure the account is properly linked and try again."
+  },
+  "raw_response": "```json\n{\n  \"status\": \"error\",\n  \"result\": {\n    \"emails_fetched\": 0,\n    \"slack_channel\": \"#slack-test\",\n    \"summary_posted\": false,\n    \"emails\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Summary Agent\",\n    \"timestamp\": \"2023-11-03T12:00:00Z\"\n  }\n}\n```\n\nIt appears there's an error with fetching emails due to an issue with the connected Gmail account. Please ensure the account is properly linked and try again."
+}
